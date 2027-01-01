@@ -64,11 +64,47 @@ collections:
   - name: "selides"
     label: "Σελίδες (κείμενα)"
     files:
-      - { name: "history", label: "Ιστορία", file: "content/pages/history.json", fields: &page_fields
+      - name: "history"
+        label: "Ιστορία"
+        file: "content/pages/history.json"
+        fields:
           - { label: "Τίτλος", name: "title", widget: "string" }
-          - { label: "Περιεχόμενο (blocks)", name: "blocks", widget: "list", fields: [
-              { label: "Τύπος", name: "type", widget: "select", options: ["paragraph", "heading", "quote"] },
-              { label: "Κείμενο", name: "text", widget: "text" } ] } }
-      - { name: "sights", label: "Αξιοθέατα", file: "content/pages/sights.json", fields: *page_fields }
-      - { name: "sindesmos", label: "Σύνδεσμος", file: "content/pages/sindesmos.json", fields: *page_fields }
-      - { name: "informations", label: "Πληροφορίες", file: "content/pages/informations.json", fields: *page_fields }
+          - label: "Περιεχόμενο (blocks)"
+            name: "blocks"
+            widget: "list"
+            fields:
+              - { label: "Τύπος", name: "type", widget: "select", options: ["paragraph", "heading", "quote"] }
+              - { label: "Κείμενο", name: "text", widget: "text" }
+      - name: "sights"
+        label: "Αξιοθέατα"
+        file: "content/pages/sights.json"
+        fields:
+          - { label: "Τίτλος", name: "title", widget: "string" }
+          - label: "Περιεχόμενο (blocks)"
+            name: "blocks"
+            widget: "list"
+            fields:
+              - { label: "Τύπος", name: "type", widget: "select", options: ["paragraph", "heading", "quote"] }
+              - { label: "Κείμενο", name: "text", widget: "text" }
+      - name: "sindesmos"
+        label: "Σύνδεσμος"
+        file: "content/pages/sindesmos.json"
+        fields:
+          - { label: "Τίτλος", name: "title", widget: "string" }
+          - label: "Περιεχόμενο (blocks)"
+            name: "blocks"
+            widget: "list"
+            fields:
+              - { label: "Τύπος", name: "type", widget: "select", options: ["paragraph", "heading", "quote"] }
+              - { label: "Κείμενο", name: "text", widget: "text" }
+      - name: "informations"
+        label: "Πληροφορίες"
+        file: "content/pages/informations.json"
+        fields:
+          - { label: "Τίτλος", name: "title", widget: "string" }
+          - label: "Περιεχόμενο (blocks)"
+            name: "blocks"
+            widget: "list"
+            fields:
+              - { label: "Τύπος", name: "type", widget: "select", options: ["paragraph", "heading", "quote"] }
+              - { label: "Κείμενο", name: "text", widget: "text" }
