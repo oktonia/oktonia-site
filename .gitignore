@@ -1,0 +1,5 @@
+site/**/*.html
+site/sitemap.xml
+site/robots.txt
+site/_redirects
+__pycache__/

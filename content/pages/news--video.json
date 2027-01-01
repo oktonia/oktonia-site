@@ -1,0 +1,32 @@
+{
+ "url": "https://oktonia.weebly.com/news/-video",
+ "slug": "news--video",
+ "title": "Ένα υπέροχο video-αφιέρωμα για την Οκτωνιά!",
+ "date": "2018-04-20",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ένα υπέροχο video-αφιέρωμα για την Οκτωνιά!"
+  },
+  {
+   "type": "paragraph",
+   "text": "20/4/2018"
+  },
+  {
+   "type": "paragraph",
+   "text": "Ένα πραγματικά εκπληκτικό video-αφιέρωμα για το χωριό μας, από το φωτογράφο και κινηματογραφιστή Νίκο Τσατσάκη και την ιστοσελίδα του www.nikost.gr, που επισκέφθηκε και κατέγραψε τις ομορφιές του χωριού μας!\nΚε Τσατσάκη σας ευχαριστούμε πολύ!"
+  },
+  {
+   "type": "link",
+   "text": "www.nikost.gr",
+   "href": "http://www.nikost.gr/"
+  },
+  {
+   "type": "youtube",
+   "video_id": "gmSdk0NwxLc",
+   "href": "https://www.youtube.com/watch?v=gmSdk0NwxLc"
+  }
+ ],
+ "date_text": "20/4/2018"
+}

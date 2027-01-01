@@ -1,0 +1,26 @@
+{
+ "url": "https://oktonia.weebly.com/map_contact.html",
+ "slug": "map_contact",
+ "title": "Χάρτης & Επικοινωνία",
+ "date": null,
+ "blocks": [
+  {
+   "type": "link",
+   "text": "Χάρτης Google Maps (embed Weebly)",
+   "href": "https://www.weebly.com/weebly/apps/generateMap.php?map=google&elementid=708232580798787701&ineditor=0&control=3&width=auto&height=250px&overviewmap=0&scalecontrol=1&typecontrol=0&zoom=13&long=24.162878399999954&lat=38.5250475&domain=www&point=1&align=2&reseller=false"
+  },
+  {
+   "type": "paragraph",
+   "text": "Οποιαδήποτε συμβουλή/παρατήρηση ή και πρόταση για τα γραφόμενα ή το φωτογραφικό υλικό που έχει χρησιμοποιηθεί θα ήταν ευπρόσδεκτη. Μπορείτε να επικοινωνήσετε μαζί μας για θέματα που αφορούν την ιστοσελίδα μέσω της φόρμας επικοινωνίας που ακολουθεί ή μέσω ηλεκτρονικού ταχυδρομείου στη διεύθυνση info@oktonia.org."
+  },
+  {
+   "type": "link",
+   "text": "info@oktonia.org",
+   "href": "mailto:info@oktonia.org"
+  },
+  {
+   "type": "paragraph",
+   "text": "ΕΠΙΜΕΛΕΙΑ ΚΕΙΜΕΝΩΝ: Παναγιώτα Γκαρούτσου - Λυμπεροπούλου\nΣοφία Αναστ. Μπουλή\nΣΥΝΤΑΞΗ - ΔΙΑΧΕΙΡΙΣΗ ΙΣΤΟΣΕΛΙΔΑΣ: Βασίλης Νικ. Παππάς\nΔημήτρης Μανδήλας\nΦΩΤΟΓΡΑΦΙΚΟ ΥΛΙΚΟ: Σταύρος Ανέστ. Βαρδακώστας\nΔημήτρης Βασ. Γκαρούτσος\nΓιάννης Παν. Κρόκος\nΣωτηρία και Μαρία Ιωάν. Μπαρόλα\nΣοφία Αναστ. Μπουλή\nΣταμάτης Χαρ. Παντελής\nΒασίλης Νικ. Παππάς\nΓιώργος και Καίτη Πιερίδη\nΝίκος και Ελένη Τσερόλα\nΔημήτρης Μανδήλας"
+  }
+ ]
+}

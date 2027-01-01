@@ -1,0 +1,4 @@
+name = "oktonia-cms-auth"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+routes = [{ pattern = "auth.oktonia.org", custom_domain = true }]

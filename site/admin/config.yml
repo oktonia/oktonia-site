@@ -1,0 +1,74 @@
+# Οκτωνιά — Sveltia CMS (συμβατό Decap). Backend: GitHub.
+# ΜΟΝΑΔΙΚΑ placeholders: repo + base_url συμπληρώνονται μόλις δημιουργηθεί
+# ο λογαριασμός GitHub και το OAuth worker (auth.oktonia.org).
+backend:
+  name: github
+  repo: oktonia/oktonia-site
+  branch: main
+locale: el
+site_url: https://oktonia.org
+display_url: https://oktonia.org
+logo_url: /assets/favicon.svg
+media_folder: "site/assets/img-web/uploads"
+public_folder: "/assets/img-web/uploads"
+slug:
+  encoding: "ascii"
+  clean_accents: true
+  sanitize_replacement: "-"
+collections:
+  - name: "nea"
+    label: "Νέα & Ανακοινώσεις"
+    label_singular: "Ανακοίνωση"
+    folder: "content/nea"
+    create: true
+    extension: "json"
+    format: "json"
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}} — {{date | date('DD/MM/YYYY')}}"
+    sortable_fields: ["date", "title"]
+    fields:
+      - { label: "Τίτλος", name: "title", widget: "string" }
+      - { label: "Ημερομηνία", name: "date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false }
+      - { label: "Φωτογραφία", name: "image", widget: "image", required: false }
+      - { label: "Λεζάντα φωτογραφίας", name: "image_caption", widget: "string", required: false }
+      - { label: "Κείμενο", name: "body", widget: "markdown" }
+  - name: "arthra"
+    label: "Άρθρα"
+    label_singular: "Άρθρο"
+    folder: "content/arthra"
+    create: true
+    extension: "json"
+    format: "json"
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields:
+      - { label: "Τίτλος", name: "title", widget: "string" }
+      - { label: "Ημερομηνία", name: "date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false }
+      - { label: "Φωτογραφία", name: "image", widget: "image", required: false }
+      - { label: "Λεζάντα φωτογραφίας", name: "image_caption", widget: "string", required: false }
+      - { label: "Κείμενο", name: "body", widget: "markdown" }
+  - name: "tefchi"
+    label: "Τεύχη Εφημερίδας"
+    label_singular: "Τεύχος"
+    folder: "content/tefchi"
+    create: true
+    extension: "json"
+    format: "json"
+    slug: "tefchos-{{fields.number}}"
+    summary: "Τεύχος {{number}} — {{month}} {{year}}"
+    fields:
+      - { label: "Αριθμός τεύχους", name: "number", widget: "number", value_type: "int", min: 1 }
+      - { label: "Μήνας (π.χ. Δεκέμβριος)", name: "month", widget: "string" }
+      - { label: "Έτος", name: "year", widget: "number", value_type: "int" }
+      - { label: "Σύνδεσμος PDF", name: "pdf_url", widget: "string", hint: "Π.χ. https://archive.oktonia.org/tefchos-198.pdf (το PDF ανεβαίνει πρώτα στο αρχείο)" }
+  - name: "selides"
+    label: "Σελίδες (κείμενα)"
+    files:
+      - { name: "history", label: "Ιστορία", file: "content/pages/history.json", fields: &page_fields
+          - { label: "Τίτλος", name: "title", widget: "string" }
+          - { label: "Περιεχόμενο (blocks)", name: "blocks", widget: "list", fields: [
+              { label: "Τύπος", name: "type", widget: "select", options: ["paragraph", "heading", "quote"] },
+              { label: "Κείμενο", name: "text", widget: "text" } ] } }
+      - { name: "sights", label: "Αξιοθέατα", file: "content/pages/sights.json", fields: *page_fields }
+      - { name: "sindesmos", label: "Σύνδεσμος", file: "content/pages/sindesmos.json", fields: *page_fields }
+      - { name: "informations", label: "Πληροφορίες", file: "content/pages/informations.json", fields: *page_fields }

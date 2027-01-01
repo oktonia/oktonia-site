@@ -1,0 +1,82 @@
+{
+ "url": "https://oktonia.weebly.com/online_newspaper.html",
+ "slug": "online_newspaper",
+ "title": "Εφημερίδα on-line",
+ "date": null,
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Στην ενότητα αυτή έχετε τη δυνατότητα να διαβάσετε online την τελευταία έκδοση της ιστορικής εφημερίδας που εκδίδει ο Σύνδεσμος Απανταχού Οκτωνιατών \"Η ΖΩΟΔΟΧΟΣ ΠΗΓΗ\".\nΣτη συνέχεια ακολουθεί πεδίο μέσω του οποίου μπορείτε να κάνετε λήψη και να αποθηκεύσετε σε ηλεκτρονική μορφή όλα τα φύλλα της εφημερίδας σε μορφή PDF αρχείου, από την αρχή της έκδοσής της έως σήμερα.\nΤέλος μπορείτε μέσω κατάλληλης φόρμας να καταχωρήσετε τη διεύθυνση ηλεκτρονικού σας ταχυδρομείου (e-mail) ώστε με κάθε έκδοση της εφημερίδας να σας αποστέλλεται αυτή αυτομάτως σε ηλεκτρονική μορφή."
+  },
+  {
+   "type": "paragraph",
+   "text": "Τεύχος 197 | Δεκέμβριος 2026"
+  },
+  {
+   "type": "link",
+   "text": "Αρχείο Google Drive (προεπισκόπηση τεύχους)",
+   "href": "https://drive.google.com/file/d/11Rl0oZt2zxe5TisxS-szXdh7ZTECxrj6/preview"
+  },
+  {
+   "type": "paragraph",
+   "text": "Αρχείο της εφημερίδας \"Η Φωνή της Οκτωνιάς\""
+  },
+  {
+   "type": "image",
+   "src": "screenshot-2021-07-22-091503_orig.jpg",
+   "alt": ""
+  },
+  {
+   "type": "paragraph",
+   "text": "Παρακάτω θα βρείτε αρχειοθετημένα ανά δεκαετία όλα τα φύλλα της εφημερίδας, από την αρχή της έκδοσής της έως σήμερα."
+  },
+  {
+   "type": "list",
+   "items": [
+    "1980 - 1990",
+    "1991 - 2000",
+    "2001 - 2010",
+    "2011 - 2020",
+    "2021 -"
+   ]
+  },
+  {
+   "type": "link",
+   "text": "Φάκελος Google Drive (αρχείο εφημερίδας)",
+   "href": "https://drive.google.com/embeddedfolderview?id=192fF-gF8JHk-jDO-AN6jRZDhUScGKqMP"
+  },
+  {
+   "type": "link",
+   "text": "Φάκελος Google Drive (αρχείο εφημερίδας)",
+   "href": "https://drive.google.com/embeddedfolderview?id=1wIeODfoHKiG8Rlb8Zr_CMuAYtPng1o0D"
+  },
+  {
+   "type": "link",
+   "text": "Φάκελος Google Drive (αρχείο εφημερίδας)",
+   "href": "https://drive.google.com/embeddedfolderview?id=1YqavLeORs7ye7Gw6lQV2jdVArCslaiQP"
+  },
+  {
+   "type": "link",
+   "text": "Φάκελος Google Drive (αρχείο εφημερίδας)",
+   "href": "https://drive.google.com/embeddedfolderview?id=1dWGGJYTFm9RwzfkK267SXlwO8nqpBBIu"
+  },
+  {
+   "type": "link",
+   "text": "Φάκελος Google Drive (αρχείο εφημερίδας)",
+   "href": "https://drive.google.com/embeddedfolderview?id=1I2oHPUAXcFxQuR4MuVwH-4LkIzpX-X7i"
+  },
+  {
+   "type": "paragraph",
+   "text": "Αίτηση αποστολής στην ηλεκτρονική σας διεύθυνση e-mail"
+  },
+  {
+   "type": "paragraph",
+   "text": "Θέλετε να λαμβάνετε στο e-mail σας την εφημερίδα όταν αυτή εκδίδεται;\nΣυμπληρώστε τη διεύθυνση ηλεκτρονικού ταχυδρομίου (e-mail) στο πεδίο που ακολουθεί και από την επόμενη έκδοση της εφημερίδας \"Η ΦΩΝΗ ΤΗΣ ΟΚΤΩΝΙΑΣ\" και στη συνέχεια θα σας αποστέλλεται αυτόματα στην ηλεκτρονική διεύθυνση που θα ορίσετε.\n* Τα στοιχεία σας παραμένουν ανώνυμα\n** Η εφημερίδα εκδίδεται από τον \"Σύνδεσμο Απανταχού Οκτωνιατών Η Ζωοδόχος Πηγή\", συνήθως 2 φορές το χρόνο."
+  },
+  {
+   "type": "link",
+   "text": "Φόρμα εγγραφής Substack (embed)",
+   "href": "https://oktonia.substack.com/embed"
+  }
+ ]
+}

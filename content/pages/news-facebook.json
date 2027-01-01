@@ -1,0 +1,32 @@
+{
+ "url": "https://oktonia.weebly.com/news/facebook",
+ "slug": "news-facebook",
+ "title": "Η Οκτωνιά στο Facebook!",
+ "date": "2017-08-22",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Η Οκτωνιά στο Facebook!"
+  },
+  {
+   "type": "paragraph",
+   "text": "22/8/2017"
+  },
+  {
+   "type": "image",
+   "src": "1-orig_orig.jpg",
+   "alt": ""
+  },
+  {
+   "type": "paragraph",
+   "text": "Στο πλαίσιο ανάδειξης του τόπου μας, δημιουργήθηκε μία νέα σελίδα στο Facebook, όπου θα αναρτώνται πληροφορίες, νέα, πολιτιστικές και κοινωνικές εκδηλώσεις, καθώς επίσης φωτογραφίες και videos που αφορούν το όμορφο χωριό μας.\nΕπισκεφθείτε την κάνοντας κλικ εδώ."
+  },
+  {
+   "type": "link",
+   "text": "εδώ",
+   "href": "https://www.facebook.com/oktoniaevias/"
+  }
+ ],
+ "date_text": "22/8/2017"
+}
