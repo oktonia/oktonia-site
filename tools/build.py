@@ -487,7 +487,10 @@ def collection(prefix, rel_list, title, eyebrow, current, desc):
                 if para.startswith("## "): blocks.append({"type":"heading","level":2,"text":para[3:]})
                 else: blocks.append({"type":"paragraph","text":para.replace("**","")})
             pg=dict(pg); pg["blocks"]=blocks
-            posts.append(((pg.get("date") or "")[:10], f.stem, pg))
+            _d=(pg.get("date") or "")[:10]
+            if "/" in _d:
+                _a=_d.split("/"); _d=f"{_a[2]}-{_a[1]}-{_a[0]}" if len(_a)==3 else _d
+            posts.append((_d, f.stem, pg))
     posts.sort(key=lambda x:x[0], reverse=True)
     items=""
     for date,slug,pg in posts:
