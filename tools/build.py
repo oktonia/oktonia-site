@@ -481,7 +481,8 @@ def collection(prefix, rel_list, title, eyebrow, current, desc):
             pg=json.loads(f.read_text())
             blocks=[]
             if pg.get("image"): blocks.append({"type":"image","src":pg["image"],"alt":pg.get("image_caption","")})
-            for para in re.split(r"\n\s*\n", pg.get("body","")):
+            import html as _html
+            for para in re.split(r"\n\s*\n", _html.unescape(pg.get("body",""))):
                 para=para.strip()
                 if not para: continue
                 if para.startswith("## "): blocks.append({"type":"heading","level":2,"text":para[3:]})
