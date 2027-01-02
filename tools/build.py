@@ -37,22 +37,22 @@ NAV = [("/","Αρχική"),("/istoria/","Ιστορία"),("/axiotheata/","Αξ
 ("/plirofories/","Πληροφορίες"),("/epikoinonia/","Επικοινωνία")]
 
 def head(title, desc, path="/"):
-    full_title = "Οκτωνιά Ευβοίας — Σύνδεσμος Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή»" if path == "/" else f"{title} — Οκτωνιά Ευβοίας"
+    full_title = "Οκτωνιά Ευβοίας — Σύνδεσμος Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή»" if path == "/" else f"{title} — Οκτωνιά Ευβοίας"
     canonical = "https://oktonia.org" + path
     og_image = "https://oktonia.org/assets/img-web/6323774_2_orig.jpg"
     org = {"@context":"https://schema.org","@type":"Organization",
-      "name":"Σύνδεσμος Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή»",
+      "name":"Σύνδεσμος Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή»",
       "url":"https://oktonia.org/","email":"info@oktonia.org",
       "address":{"@type":"PostalAddress","addressLocality":"Οκτωνιά","addressRegion":"Εύβοια","addressCountry":"GR"},
       "sameAs":["https://www.facebook.com/oktoniaevias","https://www.instagram.com/oktonia_evias","https://oktonia.substack.com"]}
     graph = [org, {"@context":"https://schema.org","@type":"WebSite","name":"Οκτωνιά Ευβοίας","url":"https://oktonia.org/","inLanguage":"el"}]
     if path == "/":
         graph += [
-          {"@context":"https://schema.org","@type":"Event","name":"Τακτική Γενική Συνέλευση Συνδέσμου Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή»",
+          {"@context":"https://schema.org","@type":"Event","name":"Τακτική Γενική Συνέλευση Συνδέσμου Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή»",
            "startDate":"2027-01-26T18:30:00+02:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
            "location":{"@type":"Place","name":"Εταιρεία Ελλήνων Λογοτεχνών","address":"Γ. Γενναδίου 8 και Ακαδημίας, Αθήνα"},
            "organizer":{"@type":"Organization","name":org["name"],"url":"https://oktonia.org/"}},
-          {"@context":"https://schema.org","@type":"Event","name":"Κοπή πίτας Συνδέσμου Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή»",
+          {"@context":"https://schema.org","@type":"Event","name":"Κοπή πίτας Συνδέσμου Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή»",
            "startDate":"2027-02-14T13:00:00+02:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
            "location":{"@type":"Place","name":"Ταβέρνα «Φωλιά»","address":"Λεωφ. Λαυρίου 200"},
            "organizer":{"@type":"Organization","name":org["name"],"url":"https://oktonia.org/"}}]
@@ -100,7 +100,7 @@ def header(current):
 <div class="header-actions"><a class="btn btn--ghost btn--small header-pill" href="/efimerida/">Εφημερίδα</a><div class="header-social"><a href="https://www.facebook.com/oktoniaevias" target="_blank" rel="noopener" aria-label="Facebook — Οκτωνιά Ευβοίας"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="https://www.instagram.com/oktonia_evias" target="_blank" rel="noopener" aria-label="Instagram — @oktonia_evias"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.9-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.6 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1zM12 2.5c-2.6 0-2.9 0-3.9.1-3.4.2-5.2 2-5.4 5.4 0 1-.1 1.3-.1 4s0 3 .1 4c.2 3.4 2 5.2 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.4-.2 5.2-2 5.4-5.4.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.4-2-5.2-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg></a></div></div>
 </div></header>
 <nav class="mobile-nav" id="mobile-nav" aria-label="Μενού" aria-hidden="true"><ul>{mitems}</ul>
-<p class="mobile-nav-foot">Σύνδεσμος Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή»</p></nav>
+<p class="mobile-nav-foot">Σύνδεσμος Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή»</p></nav>
 <main id="main">
 """
 
@@ -108,7 +108,7 @@ FOOTER = """</main>
 <footer class="site-footer"><div class="container"><div class="footer-grid">
 <div class="footer-brand">
 <a class="brand" href="/" aria-label="Οκτωνιά Ευβοίας — Αρχική"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="29" fill="none" stroke="#c9a86a" stroke-width="2.5"/><circle cx="42" cy="21" r="3.2" fill="#c9a86a"/><path d="M12 40 L25 24 L33 33 L39 27 L52 40" fill="none" stroke="#ece7dd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 47 q4.5-4 9 0 t9 0 t9 0 t9 0" fill="none" stroke="#c9a86a" stroke-width="2.6" stroke-linecap="round"/></svg></span><span class="brand-text"><strong>Οκτωνιά Ευβοίας</strong></span></a>
-<p>Σύνδεσμος Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή». Η ιστορία, τα νέα και η εφημερίδα του χωριού μας.</p>
+<p>Σύνδεσμος Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή». Η ιστορία, τα νέα και η εφημερίδα του χωριού μας.</p>
 <div class="social-row">
 <a href="https://www.facebook.com/oktoniaevias" target="_blank" rel="noopener" aria-label="Facebook — Οκτωνιά Ευβοίας"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
 <a href="https://www.instagram.com/oktonia_evias" target="_blank" rel="noopener" aria-label="Instagram — @oktonia_evias"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.9-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.6 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1zM12 2.5c-2.6 0-2.9 0-3.9.1-3.4.2-5.2 2-5.4 5.4 0 1-.1 1.3-.1 4s0 3 .1 4c.2 3.4 2 5.2 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.4-.2 5.2-2 5.4-5.4.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.4-2-5.2-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg></a>
@@ -122,7 +122,7 @@ FOOTER = """</main>
 <li><a href="/arthra/">Άρθρα</a></li><li><a href="/videos/">Videos</a></li>
 <li><a href="/epikoinonia/">Επικοινωνία</a></li></ul></nav>
 </div>
-<div class="footer-bottom"><span>© <span data-year>2026</span> Σύνδεσμος Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή»</span><span>Οκτωνιά Ευβοίας, Ελλάδα</span></div>
+<div class="footer-bottom"><span>© <span data-year>2026</span> Σύνδεσμος Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή»</span><span>Οκτωνιά Ευβοίας, Ελλάδα</span></div>
 </div></footer>
 <script src="/assets/js/main.js?v=20270101i" defer></script>
 <script src="/assets/js/motion.js?v=20270101i" defer></script>
@@ -284,7 +284,7 @@ home_body = f"""<section class="terra-hero">
 <span class="index-arr" aria-hidden="true">→</span></a>
 <a class="index-row" href="/touristikos-odigos/">
 <span class="index-num">[ 03 ]</span>
-<span class="index-main"><strong>Τουριστικός Οδηγός</strong><span>Ο οδηγός του χωριού, να τον διαβάσετε εδώ μέσα στο site ή να τον κατεβάσετε.</span></span>
+<span class="index-main"><strong>Τουριστικός Οδηγός</strong><span>Μια γνωριμία με το χωριό, τις παραλίες και τα μονοπάτια του — ξεφυλλίστε τον ή κατεβάστε τον.</span></span>
 <span class="index-thumb"><img src="{web_img('4869896_orig.jpg')}" alt="Ο όμορφος οικισμός της Μουρτερής." loading="lazy"></span>
 <span class="index-arr" aria-hidden="true">→</span></a>
 </div>
@@ -325,7 +325,7 @@ home_body = f"""<section class="terra-hero">
 </div></section>
 {NEWSLETTER}"""
 pages_made.append(write_page("index.html","Αρχική",
- "Η Οκτωνιά Ευβοίας: ιστορία, αξιοθέατα, νέα του Συνδέσμου Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή» και το αρχείο της εφημερίδας «Η Φωνή της Οκτωνιάς».",
+ "Η Οκτωνιά Ευβοίας: ιστορία, αξιοθέατα, νέα του Συνδέσμου Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή» και το αρχείο της εφημερίδας «Η Φωνή της Οκτωνιάς».",
  "/", home_body))
 
 # ---------- Απλές σελίδες περιεχομένου ----------
@@ -341,12 +341,12 @@ for slug,rel,title,eyebrow,cur,gallery in SIMPLE:
 
 # Σύνδεσμος — σωστός τίτλος + σημείωση Δ.Σ. προς επιβεβαίωση
 pg=load("sindesmos")
-body=page_hero("Ο Σύνδεσμος","Σύνδεσμος Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή»",photo="syndesmos")+f"""<section class="section"><div class="container"><div class="prose">
+body=page_hero("Ο Σύνδεσμος","Σύνδεσμος Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή»",photo="syndesmos")+f"""<section class="section"><div class="container"><div class="prose">
 {blocks_html(pg["blocks"])}
 <p class="muted small"><em>Σημείωση: η παραπάνω σύνθεση Διοικητικού Συμβουλίου προέρχεται από τις εκλογές της 23/01/2019 και θα επικαιροποιηθεί μετά τις εκλογές της Γενικής Συνέλευσης της 26/01/2027.</em></p>
 </div></div></section>"""
 pages_made.append(write_page("syndesmos/index.html","Σύνδεσμος",
- "Ο Σύνδεσμος Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή»: σκοπός, καταστατικό και Διοικητικό Συμβούλιο.",
+ "Ο Σύνδεσμος Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή»: σκοπός, καταστατικό και Διοικητικό Συμβούλιο.",
  "/syndesmos/",body))
 
 # Τουριστικός Οδηγός
@@ -378,7 +378,7 @@ pages_made.append(write_page("videos/index.html","Videos",
 
 # Επικοινωνία + newsletter
 body=page_hero("Επικοινωνία","Μιλήστε μαζί μας",photo="epikoinonia")+f"""<section class="section"><div class="container"><div class="prose">
-<p>Σύνδεσμος Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή»</p>
+<p>Σύνδεσμος Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή»</p>
 <p>Email: <a href="mailto:info@oktonia.org">info@oktonia.org</a></p>
 <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="b4dbadbe-e11b-4715-a0a1-8c9ee5ed26db">
@@ -397,7 +397,7 @@ body=page_hero("Επικοινωνία","Μιλήστε μαζί μας",photo="
 <div class="video-embed"><iframe src="https://www.google.com/maps?q=%CE%9F%CE%BA%CF%84%CF%89%CE%BD%CE%B9%CE%AC+%CE%95%CF%85%CE%B2%CE%BF%CE%AF%CE%B1%CF%82&output=embed" title="Χάρτης — Οκτωνιά Ευβοίας" loading="lazy"></iframe></div>
 </div></div></section>{NEWSLETTER}"""
 pages_made.append(write_page("epikoinonia/index.html","Επικοινωνία",
- "Επικοινωνία με τον Σύνδεσμο Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή» και εγγραφή στο newsletter.",
+ "Επικοινωνία με τον Σύνδεσμο Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή» και εγγραφή στο newsletter.",
  "/epikoinonia/",body))
 
 # ---------- Εφημερίδα + αρχείο ----------
@@ -506,7 +506,7 @@ def collection(prefix, rel_list, title, eyebrow, current, desc):
     return len(posts)
 
 n_news=collection("news","nea","Νέα & Ανακοινώσεις","Νέα","/nea/",
- "Νέα και ανακοινώσεις του Συνδέσμου Οκτωνιατών Απανταχού «Η Ζωοδόχος Πηγή».")
+ "Νέα και ανακοινώσεις του Συνδέσμου Απανταχού Οκτωνιατών «Η Ζωοδόχος Πηγή».")
 n_art=collection("articles","arthra","Άρθρα","Άρθρα","/arthra/",
  "Άρθρα για την Οκτωνιά Ευβοίας: ιστορία, άνθρωποι και μνήμες του χωριού.")
 
